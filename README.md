@@ -4,25 +4,25 @@
 
 **编译器 · 实时图形 · 开发者工具 —— 一个人的多线程实验室**
 
-![public repos](https://img.shields.io/badge/public%20repos-18-1f6feb?style=flat-square) &nbsp; ![perfmon](https://img.shields.io/github/v/release/ONGIKAN/perfmon?style=flat-square&label=perfmon&color=3fb9cc) &nbsp; ![lua-node-studio](https://img.shields.io/github/v/release/ONGIKAN/lua-node-studio?style=flat-square&label=lua-node-studio&color=2fbfa0)
+![public repos](https://img.shields.io/badge/public%20repos-19-1f6feb?style=flat-square) &nbsp; ![perfmon](https://img.shields.io/github/v/release/ONGIKAN/perfmon?style=flat-square&label=perfmon&color=3fb9cc) &nbsp; ![lua-node-studio](https://img.shields.io/github/v/release/ONGIKAN/lua-node-studio?style=flat-square&label=lua-node-studio&color=2fbfa0)
 
-18 个公开仓库 ｜ 11 个能直接打开的线上页面 ｜ 6 条发布线（Rust / Dart / TypeScript / WebGPU）
+19 个公开仓库 ｜ 11 个能直接打开的线上页面 ｜ 7 条发布线（Rust / Dart / TypeScript / WebGPU）
 
-[主线项目](#-主线项目有正式-release) ・ [在研与演示](#-在研与演示无-release有页面) ・ [Fork 与存档](#-fork-与存档) ・ [全部仓库索引](#-全部-18-个仓库)
+[主线项目](#-主线项目有正式-release) ・ [在研与演示](#-在研与演示无-release有页面) ・ [Fork 与存档](#-fork-与存档) ・ [全部仓库索引](#-全部-19-个仓库)
 
 </div>
 
 ---
 
-> **最新交付 · 2026-12-18**　`perfmon v1.0.2` ・ `cobbox v0.17.2` ・ `lua-node-studio v1.7.2`　—— 三个补丁版同日发布，均已在各自站点同步版本号与更新记录。
+> **最新交付 · 2026-12-18**　`perfmon v1.0.3` ・ `cobbox v0.17.3` ・ `lua-node-studio v1.7.3`　—— 三个补丁版同日发布，均已在各自站点同步版本号与更新记录。
 
 ## 🚀 主线项目（有正式 Release）
 
 | 项目 | 是什么 | 最新版本 | 入口 |
 |:--|:--|:--|:--|
-| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 350.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程 | `v1.0.2` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.2) ・ 资产 `PerfMon.exe` |
-| **[cobbox](https://github.com/ONGIKAN/cobbox)** | 轻量 2D 积木游戏创作平台：Blockly 积木 → IR 编译 → Phaser 4 运行时。Web 优先，触屏可玩，中英双语 | `v0.17.2` | [官网](https://ongikan.github.io/cobbox/) ・ [Release](https://github.com/ONGIKAN/cobbox/releases/tag/v0.17.2) |
-| **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；70 个自动化测试 | `v1.7.2` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.2) |
+| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 350.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程 | `v1.0.3` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.3) ・ 资产 `PerfMon.exe` |
+| **[cobbox](https://github.com/ONGIKAN/cobbox)** | 轻量 2D 积木游戏创作平台：Blockly 积木 → IR 编译 → Phaser 4 运行时。Web 优先，触屏可玩，中英双语 | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) ・ [Release](https://github.com/ONGIKAN/cobbox/releases/tag/v0.17.3) |
+| **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；76 个自动化测试 | `v1.7.3` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.3) |
 | **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.3.1` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.3.1) |
 | **[FluentL-releases](https://github.com/ONGIKAN/FluentL-releases)** + **[FluentL-site](https://github.com/ONGIKAN/FluentL-site)** | FluentL 流体仿真的交付双仓：`FluentL-releases` 只托管安装包附件（不含源码），`FluentL-site` 是官网静态站，下载入口全部回指 Release | `V0.1.45`（安装包仓） | [官网](https://ongikan.github.io/FluentL-site/) ・ [Release](https://github.com/ONGIKAN/FluentL-releases/releases) |
 
@@ -46,19 +46,20 @@
 | 仓库 | 来源 | 说明 |
 |:--|:--|:--|
 | **[argkit](https://github.com/ONGIKAN/argkit)** | **fork 自** [minimistjs/minimist](https://github.com/minimistjs/minimist) | 上游 v1.2.8（MIT）的 ONGIKAN 变体，**不是原创项目**：加了可选 `camelCase` 选项与入参防御性归一化，178 条测试全绿，版本 `v1.2.8-ongikan.1`。上游 LICENSE 与署名原样保留 |
+| **[color-convert-ongikan](https://github.com/ONGIKAN/color-convert-ongikan)** | **fork 自** [Qix-/color-convert](https://github.com/Qix-/color-convert) | 上游 3.1.3（MIT）的变体，**不是原创项目**：新增 WCAG 2.1 相对亮度与对比度两个 helper（`contrast.js`）、具名导出 `contrast`、TypeScript 声明与 tsd 断言、`NOTICE` 署名；`npm test`（xo + tsd + 两套断言）通过，版本 `3.1.3-ongikan.1` |
 | **[awesome-lua](https://github.com/ONGIKAN/awesome-lua)** | **fork**（上游为 Lua 资源清单项目） | 收藏 / 索引类仓库，**非自研** |
 | **[argkit-prefork-legacy](https://github.com/ONGIKAN/argkit-prefork-legacy)** | 本账号自建后弃用 | ⚠️ **已废弃存档**：argkit 改成真 fork 之前的旧普通仓副本，内容与 fork 同源。保留只为不断链，新代码一律看 [argkit](https://github.com/ONGIKAN/argkit) |
 
-## 📇 全部 18 个仓库
+## 📇 全部 19 个仓库
 
 <details open>
-<summary><b>完整索引（18 行，含上面已列出的项目）</b></summary>
+<summary><b>完整索引（19 行，含上面已列出的项目）</b></summary>
 
 | # | 仓库 | 最新 Release | 线上页面 |
 |:--|:--|:--|:--|
-| 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.2` | [官网](https://ongikan.github.io/perfmon/) |
-| 2 | [cobbox](https://github.com/ONGIKAN/cobbox) | `v0.17.2` | [官网](https://ongikan.github.io/cobbox/) |
-| 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.2` | [官网](https://ongikan.github.io/lua-node-studio/) |
+| 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.3` | [官网](https://ongikan.github.io/perfmon/) |
+| 2 | [cobbox](https://github.com/ONGIKAN/cobbox) | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) |
+| 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.3` | [官网](https://ongikan.github.io/lua-node-studio/) |
 | 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.3.1` | [官网](https://ongikan.github.io/lumen/) |
 | 5 | [FluentL-releases](https://github.com/ONGIKAN/FluentL-releases) | `V0.1.45` | 安装包托管仓 |
 | 6 | [FluentL-site](https://github.com/ONGIKAN/FluentL-site) | 无（官网仓） | [官网](https://ongikan.github.io/FluentL-site/) |
@@ -73,7 +74,8 @@
 | 15 | [rayon-path-tracer-gpu-wasm](https://github.com/ONGIKAN/rayon-path-tracer-gpu-wasm) | 无 | 无（库） |
 | 16 | [inkleaf](https://github.com/ONGIKAN/inkleaf) | 无 | 无（开发中） |
 | 17 | [awesome-lua](https://github.com/ONGIKAN/awesome-lua) | 无 | fork，无 |
-| 18 | [ONGIKAN](https://github.com/ONGIKAN/ONGIKAN) | 无 | 就是你现在看的这页 |
+| 18 | [color-convert-ongikan](https://github.com/ONGIKAN/color-convert-ongikan) | `3.1.3-ongikan.1` | fork |
+| 19 | [ONGIKAN](https://github.com/ONGIKAN/ONGIKAN) | 无 | 就是你现在看的这页 |
 
 </details>
 

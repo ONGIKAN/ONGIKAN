@@ -51,8 +51,8 @@
 
 ## 📇 全部 18 个仓库
 
-<details>
-<summary><b>点开看完整索引（18 行，含上面已列出的项目）</b></summary>
+<details open>
+<summary><b>完整索引（18 行，含上面已列出的项目）</b></summary>
 
 | # | 仓库 | 最新 Release | 线上页面 |
 |:--|:--|:--|:--|

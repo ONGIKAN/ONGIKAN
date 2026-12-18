@@ -14,15 +14,15 @@
 
 ---
 
-> **最新交付 · 2026-12-18**　`perfmon v1.0.3` ・ `cobbox v0.17.3` ・ `lua-node-studio v1.7.3`　—— 三个补丁版同日发布，均已在各自站点同步版本号与更新记录。
+> **最新交付 · 2026-12-19**　`perfmon v1.0.4` ・ `lua-node-studio v1.7.4`　—— 两个补丁版已发布，各自站点与这页的版本号、更新记录均已同步。
 
 ## 🚀 主线项目（有正式 Release）
 
 | 项目 | 是什么 | 最新版本 | 入口 |
 |:--|:--|:--|:--|
-| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 350.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程 | `v1.0.3` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.3) ・ 资产 `PerfMon.exe` |
+| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 351.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程 | `v1.0.4` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.4) ・ 资产 `PerfMon.exe` |
 | **[cobbox](https://github.com/ONGIKAN/cobbox)** | 轻量 2D 积木游戏创作平台：Blockly 积木 → IR 编译 → Phaser 4 运行时。Web 优先，触屏可玩，中英双语 | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) ・ [Release](https://github.com/ONGIKAN/cobbox/releases/tag/v0.17.3) |
-| **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；76 个自动化测试 | `v1.7.3` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.3) |
+| **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；80 个自动化测试 | `v1.7.4` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.4) |
 | **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.3.1` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.3.1) |
 | **[FluentL-releases](https://github.com/ONGIKAN/FluentL-releases)** + **[FluentL-site](https://github.com/ONGIKAN/FluentL-site)** | FluentL 流体仿真的交付双仓：`FluentL-releases` 只托管安装包附件（不含源码），`FluentL-site` 是官网静态站，下载入口全部回指 Release | `V0.1.45`（安装包仓） | [官网](https://ongikan.github.io/FluentL-site/) ・ [Release](https://github.com/ONGIKAN/FluentL-releases/releases) |
 
@@ -57,9 +57,9 @@
 
 | # | 仓库 | 最新 Release | 线上页面 |
 |:--|:--|:--|:--|
-| 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.3` | [官网](https://ongikan.github.io/perfmon/) |
+| 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.4` | [官网](https://ongikan.github.io/perfmon/) |
 | 2 | [cobbox](https://github.com/ONGIKAN/cobbox) | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) |
-| 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.3` | [官网](https://ongikan.github.io/lua-node-studio/) |
+| 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.4` | [官网](https://ongikan.github.io/lua-node-studio/) |
 | 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.3.1` | [官网](https://ongikan.github.io/lumen/) |
 | 5 | [FluentL-releases](https://github.com/ONGIKAN/FluentL-releases) | `V0.1.45` | 安装包托管仓 |
 | 6 | [FluentL-site](https://github.com/ONGIKAN/FluentL-site) | 无（官网仓） | [官网](https://ongikan.github.io/FluentL-site/) |

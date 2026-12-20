@@ -39,7 +39,7 @@
 | **[E31-race-car](https://github.com/ONGIKAN/E31-race-car)** | E31 赛车 · three.js 结构交互演示页（华汽车队 FSEC） | 展示页 | [打开](https://ongikan.github.io/E31-race-car/) |
 | **[rayon-path-tracer-wasm](https://github.com/ONGIKAN/rayon-path-tracer-wasm)** | Rust + rayon 多核 CPU 路径追踪渲染器的 WASM 网页版，同仓还带 GPU 双模式编辑器 | 演示页（入口在子路径） | [编辑器](https://ongikan.github.io/rayon-path-tracer-wasm/web/editor.html) |
 | **[rayon-path-tracer-gpu-wasm](https://github.com/ONGIKAN/rayon-path-tracer-gpu-wasm)** | 上一项的 GPU 后端独立 crate：cubecl 0.10 / WebGPU，刻意不带 `atomics`，让 wgpu 的 non-atomic 特性直接生效 | 库（无页面） | 看[源码](https://github.com/ONGIKAN/rayon-path-tracer-gpu-wasm) |
-| **[inkleaf](https://github.com/ONGIKAN/inkleaf)** | InkLeaf 0.6：Rust + Tauri 2 + wasm 重写的安卓触屏 / 触控笔矢量绘图编辑器，优先适配小米平板 9 Pro Max（Apache-2.0） | 开发中（未发版、暂无页面） | 看[源码](https://github.com/ONGIKAN/inkleaf) |
+| **[inkleaf](https://github.com/ONGIKAN/inkleaf)** | InkLeaf 0.6：Rust + Tauri 2 + wasm 重写的安卓触屏 / 触控笔矢量绘图编辑器，优先适配小米平板 9 Pro Max（MITNC-1.0） | 开发中（未发版、暂无页面） | 看[源码](https://github.com/ONGIKAN/inkleaf) |
 
 ## 🍴 Fork 与存档
 

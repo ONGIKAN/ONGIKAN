@@ -4,9 +4,9 @@
 
 **编译器 · 实时图形 · 开发者工具 —— 一个人的多线程实验室**
 
-![public repos](https://img.shields.io/badge/public%20repos-31-1f6feb?style=flat-square) &nbsp; ![perfmon](https://img.shields.io/github/v/release/ONGIKAN/perfmon?style=flat-square&label=perfmon&color=3fb9cc) &nbsp; ![lua-node-studio](https://img.shields.io/github/v/release/ONGIKAN/lua-node-studio?style=flat-square&label=lua-node-studio&color=2fbfa0)
+![public repos](https://img.shields.io/badge/public%20repos-32-1f6feb?style=flat-square) &nbsp; ![perfmon](https://img.shields.io/github/v/release/ONGIKAN/perfmon?style=flat-square&label=perfmon&color=3fb9cc) &nbsp; ![lua-node-studio](https://img.shields.io/github/v/release/ONGIKAN/lua-node-studio?style=flat-square&label=lua-node-studio&color=2fbfa0)
 
-31 个公开仓库 ｜ 11 个能直接打开的线上页面 ｜ 19 个有正式 Release 的仓库（Rust / Dart / TypeScript）
+32 个公开仓库 ｜ 11 个能直接打开的线上页面 ｜ 20 个有正式 Release 的仓库（Rust / Dart / TypeScript）
 
 [主线项目](#-主线项目有正式-release) ・ [在研与演示](#-在研与演示无-release有页面) ・ [Fork 与存档](#-fork-与存档) ・ [全部仓库索引](#-全部-30-个仓库)
 
@@ -14,15 +14,15 @@
 
 ---
 
-> **最新交付 · 2026-12-28**　`perfmon v1.0.14` ・ `lua-node-studio v1.7.14` ・ 新变体 `robust-point-in-polygon-ongikan 1.0.3-ongikan.1`　—— 两个补丁版与一个 fork 变体已发布，各自站点与这页的版本号、更新记录均已同步。
+> **最新交付 · 2026-12-29**　`perfmon v1.0.15` ・ `lua-node-studio v1.7.15` ・ 新变体 `earcut-ongikan 3.3.0-ongikan.1`　—— 两个补丁版与一个 fork 变体已发布，各自站点与这页的版本号、更新记录均已同步。
 
 ## 🚀 主线项目（有正式 Release）
 
 | 项目 | 是什么 | 最新版本 | 入口 |
 |:--|:--|:--|:--|
-| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 353.0 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程；跨屏时按系统建议位置重排 | `v1.0.14` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.14) ・ 资产 `PerfMon.exe` |
+| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 355.0 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程；右下角菜单里可查只读「诊断信息」（版本 / 构建 / DPI 感知 / 显示器 DPI / 刷新间隔） | `v1.0.15` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.15) ・ 资产 `PerfMon.exe` |
 | **[cobbox](https://github.com/ONGIKAN/cobbox)** | 轻量 2D 积木游戏创作平台：Blockly 积木 → IR 编译 → Phaser 4 运行时。Web 优先，触屏可玩，中英双语 | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) ・ [Release](https://github.com/ONGIKAN/cobbox/releases/tag/v0.17.3) |
-| **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；坏空档不再覆盖当前画布；147 个自动化测试 | `v1.7.14` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.14) |
+| **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；坏档不覆盖画布、首页入口先判存档可用性；153 个自动化测试 | `v1.7.15` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.15) |
 | **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.18.0` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.18.0) |
 | **[FluentL-releases](https://github.com/ONGIKAN/FluentL-releases)** + **[FluentL-site](https://github.com/ONGIKAN/FluentL-site)** | FluentL 流体仿真的交付双仓：`FluentL-releases` 只托管安装包附件（不含源码），`FluentL-site` 是官网静态站，下载入口全部回指 Release | `V0.1.45`（安装包仓） | [官网](https://ongikan.github.io/FluentL-site/) ・ [Release](https://github.com/ONGIKAN/FluentL-releases/releases) |
 
@@ -58,20 +58,21 @@
 | **[robust-point-in-polygon-ongikan](https://github.com/ONGIKAN/robust-point-in-polygon-ongikan)** | **fork 自** [mikolalysenko/robust-point-in-polygon](https://github.com/mikolalysenko/robust-point-in-polygon) | 上游 1.0.3（MIT，2D 点在多边形内判定，纯 JS）的变体，**不是原创项目**：新增退化输入守卫（顶点 < 3、坐标含 NaN/Infinity 的点统一判为外部）、包围盒前置裁剪（严格落在多边形包围盒外的点直接判外部，判定结果与旧实现逐例一致）、批量接口 `classifyMany(points, polygon)` 返回 `Int8Array`、以及逐文件独立进程的测试脚本（原 `tape a b c` 同进程跑多个文件时从第二个起会 `test exited without ending`）。`npm test` 69 → 87 用例全绿，版本 `1.0.3-ongikan.1`。上游 LICENSE 逐字节未改，另加 `NOTICE` |
 | **[shaderkit-ongikan](https://github.com/ONGIKAN/shaderkit-ongikan)** | **fork 自** [CodyJasonBennett/shaderkit](https://github.com/CodyJasonBennett/shaderkit) | 上游 v0.8.0（MIT，GLSL/WGSL 工具与 IntelliSense 库）的变体，**不是原创项目**：新增只读分析辅助 `collectIdentifiers()`（按首次出现顺序去重标识符）、`countTokens()`（可开关纳入空白 / 注释）、`collectExternals()`（列出 uniform / attribute / varying / in / out 声明与具名接口块实例名），并经 `src/index.ts` 重新导出；不改上游 tokenizer / parser / minifier 与公共 API 语义。`npm test`（vitest）142 → 149 tests 全绿，`tsc` 类型检查通过，版本 `0.8.0-ongikan.1`。上游 LICENSE 逐字节未改，另加 `NOTICE` |
 | **[fuzzy-matcher-ongikan](https://github.com/ONGIKAN/fuzzy-matcher-ongikan)** | **fork 自** [skim-rs/fuzzy-matcher](https://github.com/skim-rs/fuzzy-matcher) | 上游 0.3.7（MIT，原 `lotabout/fuzzy-matcher` 已更名归档）的变体，**不是原创项目**：新增 `candidate::Candidate` / `rank`（批量排名，分数降序、同分按字典序确定性破平）、`rank_top_k`（Top-N，`limit=0` 返回空）与 trait 方法 `fuzzy_match_ratio`（命中模式字符占比），不改上游核心打分；`cargo test` 9 → 13 tests 全绿（含 `compact` 特性），版本 `v0.3.7-ongikan.1`。上游 LICENSE 与署名原样保留 |
+| **[earcut-ongikan](https://github.com/ONGIKAN/earcut-ongikan)** | **fork 自** [mapbox/earcut](https://github.com/mapbox/earcut) | 上游 3.3.0（ISC，2D 多边形三角剖分，零运行时依赖）的变体，**不是原创项目**：新增 `bounds(data, dim=2)`（平面包围盒）、`toTriples(triangles)`（扁平索引 → 三元组数组）、`polygonArea(data, holeIndices, dim=2)`（外环面积减各洞面积，复用同一套 signed-area 公式但返回普通面积而非倍面积）三个加法导出，不改既有调用签名与三角剖分输出；`node --test` 262 → 273 tests 全绿，版本 `3.3.0-ongikan.1`。上游 LICENSE 逐字节未改，另加 `NOTICE` |
 | **[CoronaEngine](https://github.com/ONGIKAN/CoronaEngine)** | **fork 自** [CoronaEngine/CoronaEngine](https://github.com/CoronaEngine/CoronaEngine) | 纯镜像 fork，**无 ONGIKAN 改动**（不带自有提交，落后上游 9 个提交），仅作跟读上游用 |
 | **[awesome-lua](https://github.com/ONGIKAN/awesome-lua)** | **fork**（上游为 Lua 资源清单项目） | 收藏 / 索引类仓库，**非自研** |
 | **[argkit-prefork-legacy](https://github.com/ONGIKAN/argkit-prefork-legacy)** | 本账号自建后弃用 | ⚠️ **已废弃存档**：argkit 改成真 fork 之前的旧普通仓副本，内容与 fork 同源。保留只为不断链，新代码一律看 [argkit](https://github.com/ONGIKAN/argkit) |
 
-## 📇 全部 31 个仓库
+## 📇 全部 32 个仓库
 
 <details open>
-<summary><b>完整索引（31 行，含上面已列出的项目）</b></summary>
+<summary><b>完整索引（32 行，含上面已列出的项目）</b></summary>
 
 | # | 仓库 | 最新 Release | 线上页面 |
 |:--|:--|:--|:--|
-| 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.14` | [官网](https://ongikan.github.io/perfmon/) |
+| 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.15` | [官网](https://ongikan.github.io/perfmon/) |
 | 2 | [cobbox](https://github.com/ONGIKAN/cobbox) | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) |
-| 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.14` | [官网](https://ongikan.github.io/lua-node-studio/) |
+| 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.15` | [官网](https://ongikan.github.io/lua-node-studio/) |
 | 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.18.0` | [官网](https://ongikan.github.io/lumen/) |
 | 5 | [FluentL-releases](https://github.com/ONGIKAN/FluentL-releases) | `V0.1.45` | 安装包托管仓 |
 | 6 | [FluentL-site](https://github.com/ONGIKAN/FluentL-site) | 无（官网仓） | [官网](https://ongikan.github.io/FluentL-site/) |
@@ -99,7 +100,8 @@
 | 28 | [shaderkit-ongikan](https://github.com/ONGIKAN/shaderkit-ongikan) | `0.8.0-ongikan.1` | fork |
 | 29 | [ndarray-fft-ongikan](https://github.com/ONGIKAN/ndarray-fft-ongikan) | `1.0.3-ongikan.1` | fork |
 | 30 | [robust-point-in-polygon-ongikan](https://github.com/ONGIKAN/robust-point-in-polygon-ongikan) | `1.0.3-ongikan.1` | fork |
-| 31 | [ONGIKAN](https://github.com/ONGIKAN/ONGIKAN) | 无 | 就是你现在看的这页 |
+| 31 | [earcut-ongikan](https://github.com/ONGIKAN/earcut-ongikan) | `3.3.0-ongikan.1` | fork |
+| 32 | [ONGIKAN](https://github.com/ONGIKAN/ONGIKAN) | 无 | 就是你现在看的这页 |
 
 </details>
 
@@ -109,7 +111,7 @@
 <sub>
 
 数据口径：版本号只取各仓 Release 里真实存在的 tag；无 Release 的写「无 / 开发中 / 演示页」；不写星标数、不写下载量、不挂第三方统计。<br>
-本页最后一次核对：2026-12-28。
+本页最后一次核对：2026-12-29。
 
 </sub>
 </div>

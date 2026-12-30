@@ -14,16 +14,16 @@
 
 ---
 
-> **最新交付 · 2026-12-30**　`perfmon v1.0.16` ・ `lua-node-studio v1.7.16` ・ 新变体 `maxrects-packer-ongikan 3.0.0-ongikan.1`　—— 两个补丁版与一个 fork 变体已发布，各自站点与这页的版本号、更新记录均已同步。
+> **最新交付 · 2026-12-31**　`perfmon v1.0.17` ・ `lua-node-studio v1.7.17` ・ 新变体 `rust-lapper-ongikan`　—— 两个补丁版与一个 Rust fork 变体已发布，各自站点与这页的版本号、更新记录均已同步。
 
 ## 🚀 主线项目（有正式 Release）
 
 | 项目 | 是什么 | 最新版本 | 入口 |
 |:--|:--|:--|:--|
-| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 357.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程；右键菜单「诊断信息」可查版本 / 构建 / DPI 感知 / 显示器 DPI / 刷新间隔，并能一键复制成纯文本 | `v1.0.16` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.16) ・ 资产 `PerfMon.exe` |
+| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 358.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程；网卡速率被误报时按多帧证据放行（连续 3 帧超上限才判不可信）；右键菜单「诊断信息」可查版本 / 构建 / DPI 感知 / 显示器 DPI / 刷新间隔，并能一键复制成纯文本 | `v1.0.17` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.17) ・ 资产 `PerfMon.exe` |
 | **[cobbox](https://github.com/ONGIKAN/cobbox)** | 轻量 2D 积木游戏创作平台：Blockly 积木 → IR 编译 → Phaser 4 运行时。Web 优先，触屏可玩，中英双语 | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) ・ [Release](https://github.com/ONGIKAN/cobbox/releases/tag/v0.17.3) |
 | **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；坏档不覆盖画布；首页入口在后台 isolate 判存档可用性（检查中不可点）；155 个自动化测试 | `v1.7.16` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.16) |
-| **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.20.0` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.20.0) |
+| **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.21.0` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.21.0) |
 | **[FluentL-releases](https://github.com/ONGIKAN/FluentL-releases)** + **[FluentL-site](https://github.com/ONGIKAN/FluentL-site)** | FluentL 流体仿真的交付双仓：`FluentL-releases` 只托管安装包附件（不含源码），`FluentL-site` 是官网静态站，下载入口全部回指 Release | `V0.1.45`（安装包仓） | [官网](https://ongikan.github.io/FluentL-site/) ・ [Release](https://github.com/ONGIKAN/FluentL-releases/releases) |
 
 ## 🧪 在研与演示（无 Release，有页面）
@@ -74,7 +74,7 @@
 | 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.16` | [官网](https://ongikan.github.io/perfmon/) |
 | 2 | [cobbox](https://github.com/ONGIKAN/cobbox) | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) |
 | 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.16` | [官网](https://ongikan.github.io/lua-node-studio/) |
-| 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.20.0` | [官网](https://ongikan.github.io/lumen/) |
+| 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.21.0` | [官网](https://ongikan.github.io/lumen/) |
 | 5 | [FluentL-releases](https://github.com/ONGIKAN/FluentL-releases) | `V0.1.45` | 安装包托管仓 |
 | 6 | [FluentL-site](https://github.com/ONGIKAN/FluentL-site) | 无（官网仓） | [官网](https://ongikan.github.io/FluentL-site/) |
 | 7 | [argkit](https://github.com/ONGIKAN/argkit) | `v1.2.8-ongikan.1` | fork |

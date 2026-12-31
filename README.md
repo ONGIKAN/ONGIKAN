@@ -4,26 +4,26 @@
 
 **编译器 · 实时图形 · 开发者工具 —— 一个人的多线程实验室**
 
-![public repos](https://img.shields.io/badge/public%20repos-34-1f6feb?style=flat-square) &nbsp; ![perfmon](https://img.shields.io/github/v/release/ONGIKAN/perfmon?style=flat-square&label=perfmon&color=3fb9cc) &nbsp; ![lua-node-studio](https://img.shields.io/github/v/release/ONGIKAN/lua-node-studio?style=flat-square&label=lua-node-studio&color=2fbfa0)
+![public repos](https://img.shields.io/badge/public%20repos-35-1f6feb?style=flat-square) &nbsp; ![perfmon](https://img.shields.io/github/v/release/ONGIKAN/perfmon?style=flat-square&label=perfmon&color=3fb9cc) &nbsp; ![lua-node-studio](https://img.shields.io/github/v/release/ONGIKAN/lua-node-studio?style=flat-square&label=lua-node-studio&color=2fbfa0)
 
-34 个公开仓库 ｜ 11 个能直接打开的线上页面 ｜ 22 个有正式 Release 的仓库（Rust / Dart / TypeScript）
+35 个公开仓库 ｜ 11 个能直接打开的线上页面 ｜ 23 个有正式 Release 的仓库（Rust / Dart / TypeScript）
 
-[主线项目](#-主线项目有正式-release) ・ [在研与演示](#-在研与演示无-release有页面) ・ [Fork 与存档](#-fork-与存档) ・ [全部仓库索引](#-全部-34-个仓库)
+[主线项目](#-主线项目有正式-release) ・ [在研与演示](#-在研与演示无-release有页面) ・ [Fork 与存档](#-fork-与存档) ・ [全部仓库索引](#-全部-35-个仓库)
 
 </div>
 
 ---
 
-> **最新交付 · 2026-12-31**　`perfmon v1.0.17` ・ `lua-node-studio v1.7.17` ・ 新变体 `rust-lapper-ongikan v2.0.1-ongikan.1`　—— 两个补丁版与一个 Rust fork 变体已发布，各自站点与这页的版本号、更新记录均已同步。
+> **最新交付 · 2027-01-01**　`perfmon v1.0.18` ・ `lua-node-studio v1.7.18` ・ 新变体 `kurbo-ongikan v0.13.2-ongikan.1`　—— 两个补丁版与一个 2D 几何 fork 变体已发布，各自站点与这页的版本号、更新记录均已同步。
 
 ## 🚀 主线项目（有正式 Release）
 
 | 项目 | 是什么 | 最新版本 | 入口 |
 |:--|:--|:--|:--|
-| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 358.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程；网卡速率被误报时按多帧证据放行（连续 3 帧超上限才判不可信）；右键菜单「诊断信息」可查版本 / 构建 / DPI 感知 / 显示器 DPI / 刷新间隔，并能一键复制成纯文本 | `v1.0.17` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.17) ・ 资产 `PerfMon.exe` |
+| **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 359.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程；网卡速率被误报时按多帧证据放行（连续 3 帧超上限才判不可信），不可信状态直接在主界面出提示行（不再只在诊断文本里）；右键菜单「诊断信息」可查版本 / 构建 / DPI 感知 / 显示器 DPI / 刷新间隔，并能一键复制成纯文本 | `v1.0.18` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.18) ・ 资产 `PerfMon.exe` |
 | **[cobbox](https://github.com/ONGIKAN/cobbox)** | 轻量 2D 积木游戏创作平台：Blockly 积木 → IR 编译 → Phaser 4 运行时。Web 优先，触屏可玩，中英双语 | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) ・ [Release](https://github.com/ONGIKAN/cobbox/releases/tag/v0.17.3) |
-| **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；工程文件原子写（tmp + flush + rename，写一半崩了旧档仍可读）；首页入口在后台 isolate 判存档可用性（检查中不可点）；162 个自动化测试 | `v1.7.17` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.17) |
-| **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.21.0` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.21.0) |
+| **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；工程文件原子写（tmp + flush + rename，写一半崩了旧档仍可读）；工程列表元数据的读-改-写进串行链（并发登记/删除/改名不再互相覆盖条目）；首页入口在后台 isolate 判存档可用性（检查中不可点）；165 个自动化测试 | `v1.7.18` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.18) |
+| **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.22.0` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.22.0) |
 | **[FluentL-releases](https://github.com/ONGIKAN/FluentL-releases)** + **[FluentL-site](https://github.com/ONGIKAN/FluentL-site)** | FluentL 流体仿真的交付双仓：`FluentL-releases` 只托管安装包附件（不含源码），`FluentL-site` 是官网静态站，下载入口全部回指 Release | `V0.1.45`（安装包仓） | [官网](https://ongikan.github.io/FluentL-site/) ・ [Release](https://github.com/ONGIKAN/FluentL-releases/releases) |
 
 ## 🧪 在研与演示（无 Release，有页面）
@@ -61,21 +61,22 @@
 | **[earcut-ongikan](https://github.com/ONGIKAN/earcut-ongikan)** | **fork 自** [mapbox/earcut](https://github.com/mapbox/earcut) | 上游 3.3.0（ISC，2D 多边形三角剖分，零运行时依赖）的变体，**不是原创项目**：新增 `bounds(data, dim=2)`（平面包围盒）、`toTriples(triangles)`（扁平索引 → 三元组数组）、`polygonArea(data, holeIndices, dim=2)`（外环面积减各洞面积，复用同一套 signed-area 公式但返回普通面积而非倍面积）三个加法导出，不改既有调用签名与三角剖分输出；`node --test` 262 → 273 tests 全绿，版本 `3.3.0-ongikan.1`。上游 LICENSE 逐字节未改，另加 `NOTICE` |
 | **[maxrects-packer-ongikan](https://github.com/ONGIKAN/maxrects-packer-ongikan)** | **fork 自** [soimy/maxrects-packer](https://github.com/soimy/maxrects-packer) | 上游 3.0.0（MIT，精灵表 / 图集打包器，MaxRects 装箱）的变体，**不是原创项目**：新增四个只读指标 `count` / `occupiedArea()` / `binArea()` / `utilization()`（占用面积 ÷ 容量面积，空仓返回 0），不改打包与放置语义、不动 `RUNTIME_EXPORTS` 契约；`npx vitest run` 227 → 233 tests 全绿，版本 `3.0.0-ongikan.1`。上游 LICENSE 逐字节未改，另加 `NOTICE` |
 | **[rust-lapper-ongikan](https://github.com/ONGIKAN/rust-lapper-ongikan)** | **fork 自** [sstadick/rust-lapper](https://github.com/sstadick/rust-lapper) | 上游 2.0.1（MIT，Rust 区间重叠索引，`Lapper` 结构）的变体，**不是原创项目**：新增两个只读访问器 `contains_point(p)`（半开 `[start, stop)` 覆盖判定，口径与上游 `Interval::overlap` 一致）与 `span()`（整体外接 `(min start, max stop)`，空集合 `None`，O(1) 取 `starts.first()` / `stops.last()`），不改既有方法签名与字段；`cargo test` 47 → 55 passed 全绿（含 doctest 11 → 13），版本 `v2.0.1-ongikan.1`。上游 LICENSE 逐字节未改，另加 `NOTICE` |
+| **[kurbo-ongikan](https://github.com/ONGIKAN/kurbo-ongikan)** | **fork 自** [linebender/kurbo](https://github.com/linebender/kurbo) | 上游 0.13.2（Apache-2.0 / MIT 双许可，2D 曲线与几何，零系统依赖）的变体，**不是原创项目**：新增三个只读访问器 `Rect::corners()`（四角点，顺序与宽高正负无关）、`Rect::diagonal()`（`√(w²+h²)`，走 `f64::hypot` 防中间溢出）、`Circle::diameter()`（`2 * radius`，符号随 radius），不改上游既有签名、字段与行为；`cargo test` 301 → 303 passed 全绿，版本 `v0.13.2-ongikan.1`。两份上游 LICENSE 逐字节未改，另加 `NOTICE` |
 | **[CoronaEngine](https://github.com/ONGIKAN/CoronaEngine)** | **fork 自** [CoronaEngine/CoronaEngine](https://github.com/CoronaEngine/CoronaEngine) | 纯镜像 fork，**无 ONGIKAN 改动**（不带自有提交，落后上游 9 个提交），仅作跟读上游用 |
 | **[awesome-lua](https://github.com/ONGIKAN/awesome-lua)** | **fork**（上游为 Lua 资源清单项目） | 收藏 / 索引类仓库，**非自研** |
 | **[argkit-prefork-legacy](https://github.com/ONGIKAN/argkit-prefork-legacy)** | 本账号自建后弃用 | ⚠️ **已废弃存档**：argkit 改成真 fork 之前的旧普通仓副本，内容与 fork 同源。保留只为不断链，新代码一律看 [argkit](https://github.com/ONGIKAN/argkit) |
 
-## 📇 全部 34 个仓库
+## 📇 全部 35 个仓库
 
 <details open>
-<summary><b>完整索引（34 行，含上面已列出的项目）</b></summary>
+<summary><b>完整索引（35 行，含上面已列出的项目）</b></summary>
 
 | # | 仓库 | 最新 Release | 线上页面 |
 |:--|:--|:--|:--|
-| 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.17` | [官网](https://ongikan.github.io/perfmon/) |
+| 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.18` | [官网](https://ongikan.github.io/perfmon/) |
 | 2 | [cobbox](https://github.com/ONGIKAN/cobbox) | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) |
-| 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.17` | [官网](https://ongikan.github.io/lua-node-studio/) |
-| 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.21.0` | [官网](https://ongikan.github.io/lumen/) |
+| 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.18` | [官网](https://ongikan.github.io/lua-node-studio/) |
+| 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.22.0` | [官网](https://ongikan.github.io/lumen/) |
 | 5 | [FluentL-releases](https://github.com/ONGIKAN/FluentL-releases) | `V0.1.45` | 安装包托管仓 |
 | 6 | [FluentL-site](https://github.com/ONGIKAN/FluentL-site) | 无（官网仓） | [官网](https://ongikan.github.io/FluentL-site/) |
 | 7 | [argkit](https://github.com/ONGIKAN/argkit) | `v1.2.8-ongikan.1` | fork |
@@ -105,7 +106,8 @@
 | 31 | [earcut-ongikan](https://github.com/ONGIKAN/earcut-ongikan) | `3.3.0-ongikan.1` | fork |
 | 32 | [maxrects-packer-ongikan](https://github.com/ONGIKAN/maxrects-packer-ongikan) | `3.0.0-ongikan.1` | fork |
 | 33 | [rust-lapper-ongikan](https://github.com/ONGIKAN/rust-lapper-ongikan) | `v2.0.1-ongikan.1` | fork |
-| 34 | [ONGIKAN](https://github.com/ONGIKAN/ONGIKAN) | 无 | 就是你现在看的这页 |
+| 34 | [kurbo-ongikan](https://github.com/ONGIKAN/kurbo-ongikan) | `v0.13.2-ongikan.1` | fork |
+| 35 | [ONGIKAN](https://github.com/ONGIKAN/ONGIKAN) | 无 | 就是你现在看的这页 |
 
 </details>
 

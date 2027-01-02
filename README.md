@@ -4,17 +4,17 @@
 
 **编译器 · 实时图形 · 开发者工具 —— 一个人的多线程实验室**
 
-![public repos](https://img.shields.io/badge/public%20repos-35-1f6feb?style=flat-square) &nbsp; ![perfmon](https://img.shields.io/github/v/release/ONGIKAN/perfmon?style=flat-square&label=perfmon&color=3fb9cc) &nbsp; ![lua-node-studio](https://img.shields.io/github/v/release/ONGIKAN/lua-node-studio?style=flat-square&label=lua-node-studio&color=2fbfa0)
+![public repos](https://img.shields.io/badge/public%20repos-37-1f6feb?style=flat-square) &nbsp; ![perfmon](https://img.shields.io/github/v/release/ONGIKAN/perfmon?style=flat-square&label=perfmon&color=3fb9cc) &nbsp; ![lua-node-studio](https://img.shields.io/github/v/release/ONGIKAN/lua-node-studio?style=flat-square&label=lua-node-studio&color=2fbfa0)
 
-35 个公开仓库 ｜ 11 个能直接打开的线上页面 ｜ 23 个有正式 Release 的仓库（Rust / Dart / TypeScript）
+37 个公开仓库 ｜ 12 个能直接打开的线上页面 ｜ 23 个有正式 Release 的仓库（Rust / Dart / TypeScript）
 
-[主线项目](#-主线项目有正式-release) ・ [在研与演示](#-在研与演示无-release有页面) ・ [Fork 与存档](#-fork-与存档) ・ [全部仓库索引](#-全部-35-个仓库)
+[主线项目](#-主线项目有正式-release) ・ [在研与演示](#-在研与演示无-release有页面) ・ [Fork 与存档](#-fork-与存档) ・ [全部仓库索引](#-全部-37-个仓库)
 
 </div>
 
 ---
 
-> **最新交付 · 2027-01-01**　`perfmon v1.0.18` ・ `lua-node-studio v1.7.18` ・ 新变体 `kurbo-ongikan v0.13.2-ongikan.1`　—— 两个补丁版与一个 2D 几何 fork 变体已发布，各自站点与这页的版本号、更新记录均已同步。
+> **最新交付 · 2027-01-02**　新仓 [`crppe`](https://github.com/ONGIKAN/crppe)（three.js 的 WebGPU 路径追踪器，官网即实时演示）・ `rayon-path-tracer-wasm` 线上 CPU 渲染修复（Service Worker 补跨源隔离头，Pages 上不再是"点了没反应"）・ `lumen v0.24.0`　—— 本页版本号与索引已按 2027-01-02 的 GitHub API 实测重核。
 
 ## 🚀 主线项目（有正式 Release）
 
@@ -23,8 +23,8 @@
 | **[perfmon](https://github.com/ONGIKAN/perfmon)** | 零依赖的 Windows 悬浮系统性能监视器。Rust 手写 win32，无渲染循环、无后台线程、无第三方库，单 exe 约 359.5 KiB，盯 CPU / 内存 / GPU / 磁盘 / 网络 / 进程；网卡速率被误报时按多帧证据放行（连续 3 帧超上限才判不可信），不可信状态直接在主界面出提示行（不再只在诊断文本里）；右键菜单「诊断信息」可查版本 / 构建 / DPI 感知 / 显示器 DPI / 刷新间隔，并能一键复制成纯文本 | `v1.0.18` | [官网](https://ongikan.github.io/perfmon/) ・ [Release](https://github.com/ONGIKAN/perfmon/releases/tag/v1.0.18) ・ 资产 `PerfMon.exe` |
 | **[cobbox](https://github.com/ONGIKAN/cobbox)** | 轻量 2D 积木游戏创作平台：Blockly 积木 → IR 编译 → Phaser 4 运行时。Web 优先，触屏可玩，中英双语 | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) ・ [Release](https://github.com/ONGIKAN/cobbox/releases/tag/v0.17.3) |
 | **[lua-node-studio](https://github.com/ONGIKAN/lua-node-studio)** | Flutter 可视化节点式 Lua 编程器：拖拽节点生成 Lua 代码，内置 Lua 5.3 运行时、算法模块节点与 AI 对话生成节点图；工程文件原子写（tmp + flush + rename，写一半崩了旧档仍可读）；工程列表元数据的读-改-写进串行链（并发登记/删除/改名不再互相覆盖条目）；首页入口在后台 isolate 判存档可用性（检查中不可点）；165 个自动化测试 | `v1.7.18` | [官网](https://ongikan.github.io/lua-node-studio/) ・ [Release](https://github.com/ONGIKAN/lua-node-studio/releases/tag/v1.7.18) |
-| **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.22.0` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.22.0) |
-| **[FluentL-releases](https://github.com/ONGIKAN/FluentL-releases)** + **[FluentL-site](https://github.com/ONGIKAN/FluentL-site)** | FluentL 流体仿真的交付双仓：`FluentL-releases` 只托管安装包附件（不含源码），`FluentL-site` 是官网静态站，下载入口全部回指 Release | `V0.1.45`（安装包仓） | [官网](https://ongikan.github.io/FluentL-site/) ・ [Release](https://github.com/ONGIKAN/FluentL-releases/releases) |
+| **[lumen](https://github.com/ONGIKAN/lumen)** | 自举的小语言编译器：Rust 后端 + C 代码生成 + Cranelift JIT，覆盖 P0–P6 工程能力，带 9 内核 × 11 语言基准 | `v0.24.0` | [官网](https://ongikan.github.io/lumen/) ・ [Release](https://github.com/ONGIKAN/lumen/releases/tag/v0.24.0) |
+| **[FluentL](https://github.com/ONGIKAN/FluentL)** + **[FluentL-releases](https://github.com/ONGIKAN/FluentL-releases)** + **[FluentL-site](https://github.com/ONGIKAN/FluentL-site)** | FluentL 本地 LBM 流体仿真桌面工具（Rust）：STEP/STL 几何 → 均匀笛卡尔格点 → CPU/GPU 求解，同一工作台看切片云图、体云图、壁面云图、流线与迹线；`FluentL` 是源码仓（Rust，27 MB，无 Release），`FluentL-releases` 只托管 MSI / APK 附件，`FluentL-site` 是官网静态站，下载入口全部回指 Release | `V0.1.45`（安装包仓） | [官网](https://ongikan.github.io/FluentL-site/) ・ [Release](https://github.com/ONGIKAN/FluentL-releases/releases) |
 
 ## 🧪 在研与演示（无 Release，有页面）
 
@@ -32,12 +32,13 @@
 
 | 项目 | 是什么 | 状态 | 打开 |
 |:--|:--|:--|:--|
+| **[crppe](https://github.com/ONGIKAN/crppe)** | 给 three.js 用的 WebGPU 路径追踪渲染器：零构建单文件 ES module，`import { createPathTracer }` 即把任意 `THREE.Scene` 从光栅化切到真路径追踪。CPU 侧 SAH 分箱 BVH、WGSL compute megakernel、MIS、à-trous 降噪、瓦片自适应采样。官网首屏右侧就是它的实时渲染 | 新仓（2027-01-02），演示页 | [官网/在线体验](https://ongikan.github.io/crppe/) |
 | **[ai-tank-arena](https://github.com/ONGIKAN/ai-tank-arena)** | AI 坦克大乱斗：单文件 17 台坦克混战，含神经网络策略 NEURO 迭代版 | 演示页 | [试玩](https://ongikan.github.io/ai-tank-arena/) |
 | **[lua-mindscape](https://github.com/ONGIKAN/lua-mindscape)** | 把 Lua 求值过程看成一条活的 AST 轨迹，可交互原型、双语、可装成 PWA | 原型 | [打开](https://ongikan.github.io/lua-mindscape/) |
 | **[lua-wasm-editor](https://github.com/ONGIKAN/lua-wasm-editor)** | 浏览器内 Lua 学习编辑器：纯 Rust 的 Lua 5.4 解释器编译成 WASM，零后端 | 演示页 | [打开](https://ongikan.github.io/lua-wasm-editor/) |
 | **[super-moyu](https://github.com/ONGIKAN/super-moyu)** | 超级墨影 28 号赛车 · three.js 结构交互展示（安徽理工大学方程式赛车队） | 展示页 | [打开](https://ongikan.github.io/super-moyu/) |
 | **[E31-race-car](https://github.com/ONGIKAN/E31-race-car)** | E31 赛车 · three.js 结构交互演示页（华汽车队 FSEC） | 展示页 | [打开](https://ongikan.github.io/E31-race-car/) |
-| **[rayon-path-tracer-wasm](https://github.com/ONGIKAN/rayon-path-tracer-wasm)** | Rust + rayon 多核 CPU 路径追踪渲染器的 WASM 网页版，同仓还带 GPU 双模式编辑器 | 演示页（入口在子路径） | [编辑器](https://ongikan.github.io/rayon-path-tracer-wasm/web/editor.html) |
+| **[rayon-path-tracer-wasm](https://github.com/ONGIKAN/rayon-path-tracer-wasm)** | Rust + rayon 多核 CPU 路径追踪渲染器的 WASM 网页版，同仓还带 GPU 双模式编辑器。Pages 上没有 COOP/COEP 响应头，页面用 Service Worker 自己补齐（首次访问自动重载一次），拿不到隔离时退化为单线程渲染而不是拒绝启动 | 演示页（入口在子路径） | [CPU 经典渲染页](https://ongikan.github.io/rayon-path-tracer-wasm/web/index.html) ・ [编辑器](https://ongikan.github.io/rayon-path-tracer-wasm/web/editor.html) |
 | **[rayon-path-tracer-gpu-wasm](https://github.com/ONGIKAN/rayon-path-tracer-gpu-wasm)** | 上一项的 GPU 后端独立 crate：cubecl 0.10 / WebGPU，刻意不带 `atomics`，让 wgpu 的 non-atomic 特性直接生效 | 库（无页面） | 看[源码](https://github.com/ONGIKAN/rayon-path-tracer-gpu-wasm) |
 | **[inkleaf](https://github.com/ONGIKAN/inkleaf)** | InkLeaf 0.6：Rust + Tauri 2 + wasm 重写的安卓触屏 / 触控笔矢量绘图编辑器，优先适配小米平板 9 Pro Max（MITNC-1.0） | 开发中（未发版、暂无页面） | 看[源码](https://github.com/ONGIKAN/inkleaf) |
 
@@ -66,48 +67,50 @@
 | **[awesome-lua](https://github.com/ONGIKAN/awesome-lua)** | **fork**（上游为 Lua 资源清单项目） | 收藏 / 索引类仓库，**非自研** |
 | **[argkit-prefork-legacy](https://github.com/ONGIKAN/argkit-prefork-legacy)** | 本账号自建后弃用 | ⚠️ **已废弃存档**：argkit 改成真 fork 之前的旧普通仓副本，内容与 fork 同源。保留只为不断链，新代码一律看 [argkit](https://github.com/ONGIKAN/argkit) |
 
-## 📇 全部 35 个仓库
+## 📇 全部 37 个仓库
 
 <details open>
-<summary><b>完整索引（35 行，含上面已列出的项目）</b></summary>
+<summary><b>完整索引（37 行，含上面已列出的项目）</b></summary>
 
 | # | 仓库 | 最新 Release | 线上页面 |
 |:--|:--|:--|:--|
 | 1 | [perfmon](https://github.com/ONGIKAN/perfmon) | `v1.0.18` | [官网](https://ongikan.github.io/perfmon/) |
 | 2 | [cobbox](https://github.com/ONGIKAN/cobbox) | `v0.17.3` | [官网](https://ongikan.github.io/cobbox/) |
 | 3 | [lua-node-studio](https://github.com/ONGIKAN/lua-node-studio) | `v1.7.18` | [官网](https://ongikan.github.io/lua-node-studio/) |
-| 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.22.0` | [官网](https://ongikan.github.io/lumen/) |
-| 5 | [FluentL-releases](https://github.com/ONGIKAN/FluentL-releases) | `V0.1.45` | 安装包托管仓 |
-| 6 | [FluentL-site](https://github.com/ONGIKAN/FluentL-site) | 无（官网仓） | [官网](https://ongikan.github.io/FluentL-site/) |
-| 7 | [argkit](https://github.com/ONGIKAN/argkit) | `v1.2.8-ongikan.1` | fork |
-| 8 | [argkit-prefork-legacy](https://github.com/ONGIKAN/argkit-prefork-legacy) | `v1.2.8-ongikan.1` | 废弃存档 |
-| 9 | [ai-tank-arena](https://github.com/ONGIKAN/ai-tank-arena) | 无 | [演示页](https://ongikan.github.io/ai-tank-arena/) |
-| 10 | [lua-mindscape](https://github.com/ONGIKAN/lua-mindscape) | 无 | [演示页](https://ongikan.github.io/lua-mindscape/) |
-| 11 | [lua-wasm-editor](https://github.com/ONGIKAN/lua-wasm-editor) | 无 | [演示页](https://ongikan.github.io/lua-wasm-editor/) |
-| 12 | [super-moyu](https://github.com/ONGIKAN/super-moyu) | 无 | [演示页](https://ongikan.github.io/super-moyu/) |
-| 13 | [E31-race-car](https://github.com/ONGIKAN/E31-race-car) | 无 | [演示页](https://ongikan.github.io/E31-race-car/) |
-| 14 | [rayon-path-tracer-wasm](https://github.com/ONGIKAN/rayon-path-tracer-wasm) | 无 | [编辑器](https://ongikan.github.io/rayon-path-tracer-wasm/web/editor.html) |
-| 15 | [rayon-path-tracer-gpu-wasm](https://github.com/ONGIKAN/rayon-path-tracer-gpu-wasm) | 无 | 无（库） |
-| 16 | [inkleaf](https://github.com/ONGIKAN/inkleaf) | 无 | 无（开发中） |
-| 17 | [awesome-lua](https://github.com/ONGIKAN/awesome-lua) | 无 | fork，无 |
-| 18 | [color-convert-ongikan](https://github.com/ONGIKAN/color-convert-ongikan) | `3.1.3-ongikan.1` | fork |
-| 19 | [slugify-ongikan](https://github.com/ONGIKAN/slugify-ongikan) | `v4.0.1-ongikan.1` | fork |
-| 20 | [yocto-queue-ongikan](https://github.com/ONGIKAN/yocto-queue-ongikan) | `v1.2.2-ongikan.1` | fork |
-| 21 | [CoronaEngine](https://github.com/ONGIKAN/CoronaEngine) | 无（镜像 fork） | fork，无 |
-| 22 | [onetime-ongikan](https://github.com/ONGIKAN/onetime-ongikan) | `v8.0.0-ongikan.1` | fork |
-| 23 | [uint8array-extras-ongikan](https://github.com/ONGIKAN/uint8array-extras-ongikan) | `v1.6.0-ongikan.1` | fork |
-| 24 | [filter-obj-ongikan](https://github.com/ONGIKAN/filter-obj-ongikan) | `v6.1.0-ongikan.1` | fork |
-| 25 | [round-to-ongikan](https://github.com/ONGIKAN/round-to-ongikan) | `v8.0.1-ongikan.1` | fork |
-| 26 | [fuzzy-matcher-ongikan](https://github.com/ONGIKAN/fuzzy-matcher-ongikan) | `v0.3.7-ongikan.1` | fork |
-| 27 | [algorithms-in-dart-ongikan](https://github.com/ONGIKAN/algorithms-in-dart-ongikan) | `v1.0.0-ongikan.1` | fork |
-| 28 | [shaderkit-ongikan](https://github.com/ONGIKAN/shaderkit-ongikan) | `0.8.0-ongikan.1` | fork |
-| 29 | [ndarray-fft-ongikan](https://github.com/ONGIKAN/ndarray-fft-ongikan) | `1.0.3-ongikan.1` | fork |
-| 30 | [robust-point-in-polygon-ongikan](https://github.com/ONGIKAN/robust-point-in-polygon-ongikan) | `1.0.3-ongikan.1` | fork |
-| 31 | [earcut-ongikan](https://github.com/ONGIKAN/earcut-ongikan) | `3.3.0-ongikan.1` | fork |
-| 32 | [maxrects-packer-ongikan](https://github.com/ONGIKAN/maxrects-packer-ongikan) | `3.0.0-ongikan.1` | fork |
-| 33 | [rust-lapper-ongikan](https://github.com/ONGIKAN/rust-lapper-ongikan) | `v2.0.1-ongikan.1` | fork |
-| 34 | [kurbo-ongikan](https://github.com/ONGIKAN/kurbo-ongikan) | `v0.13.2-ongikan.1` | fork |
-| 35 | [ONGIKAN](https://github.com/ONGIKAN/ONGIKAN) | 无 | 就是你现在看的这页 |
+| 4 | [lumen](https://github.com/ONGIKAN/lumen) | `v0.24.0` | [官网](https://ongikan.github.io/lumen/) |
+| 5 | [crppe](https://github.com/ONGIKAN/crppe) | 无 | [官网](https://ongikan.github.io/crppe/) |
+| 6 | [FluentL](https://github.com/ONGIKAN/FluentL) | 无（源码仓） | 无 |
+| 7 | [FluentL-releases](https://github.com/ONGIKAN/FluentL-releases) | `V0.1.45` | 安装包托管仓 |
+| 8 | [FluentL-site](https://github.com/ONGIKAN/FluentL-site) | 无（官网仓） | [官网](https://ongikan.github.io/FluentL-site/) |
+| 9 | [argkit](https://github.com/ONGIKAN/argkit) | `v1.2.8-ongikan.1` | fork |
+| 10 | [argkit-prefork-legacy](https://github.com/ONGIKAN/argkit-prefork-legacy) | `v1.2.8-ongikan.1` | 废弃存档 |
+| 11 | [ai-tank-arena](https://github.com/ONGIKAN/ai-tank-arena) | 无 | [演示页](https://ongikan.github.io/ai-tank-arena/) |
+| 12 | [lua-mindscape](https://github.com/ONGIKAN/lua-mindscape) | 无 | [演示页](https://ongikan.github.io/lua-mindscape/) |
+| 13 | [lua-wasm-editor](https://github.com/ONGIKAN/lua-wasm-editor) | 无 | [演示页](https://ongikan.github.io/lua-wasm-editor/) |
+| 14 | [super-moyu](https://github.com/ONGIKAN/super-moyu) | 无 | [演示页](https://ongikan.github.io/super-moyu/) |
+| 15 | [E31-race-car](https://github.com/ONGIKAN/E31-race-car) | 无 | [演示页](https://ongikan.github.io/E31-race-car/) |
+| 16 | [rayon-path-tracer-wasm](https://github.com/ONGIKAN/rayon-path-tracer-wasm) | 无 | [CPU 渲染页](https://ongikan.github.io/rayon-path-tracer-wasm/web/index.html) |
+| 17 | [rayon-path-tracer-gpu-wasm](https://github.com/ONGIKAN/rayon-path-tracer-gpu-wasm) | 无 | 无（库） |
+| 18 | [inkleaf](https://github.com/ONGIKAN/inkleaf) | 无 | 无（开发中） |
+| 19 | [awesome-lua](https://github.com/ONGIKAN/awesome-lua) | 无 | fork，无 |
+| 20 | [color-convert-ongikan](https://github.com/ONGIKAN/color-convert-ongikan) | `3.1.3-ongikan.1` | fork |
+| 21 | [slugify-ongikan](https://github.com/ONGIKAN/slugify-ongikan) | `v4.0.1-ongikan.1` | fork |
+| 22 | [yocto-queue-ongikan](https://github.com/ONGIKAN/yocto-queue-ongikan) | `v1.2.2-ongikan.1` | fork |
+| 23 | [CoronaEngine](https://github.com/ONGIKAN/CoronaEngine) | 无（镜像 fork） | fork，无 |
+| 24 | [onetime-ongikan](https://github.com/ONGIKAN/onetime-ongikan) | `v8.0.0-ongikan.1` | fork |
+| 25 | [uint8array-extras-ongikan](https://github.com/ONGIKAN/uint8array-extras-ongikan) | `v1.6.0-ongikan.1` | fork |
+| 26 | [filter-obj-ongikan](https://github.com/ONGIKAN/filter-obj-ongikan) | `v6.1.0-ongikan.1` | fork |
+| 27 | [round-to-ongikan](https://github.com/ONGIKAN/round-to-ongikan) | `v8.0.1-ongikan.1` | fork |
+| 28 | [fuzzy-matcher-ongikan](https://github.com/ONGIKAN/fuzzy-matcher-ongikan) | `v0.3.7-ongikan.1` | fork |
+| 29 | [algorithms-in-dart-ongikan](https://github.com/ONGIKAN/algorithms-in-dart-ongikan) | `v1.0.0-ongikan.1` | fork |
+| 30 | [shaderkit-ongikan](https://github.com/ONGIKAN/shaderkit-ongikan) | `0.8.0-ongikan.1` | fork |
+| 31 | [ndarray-fft-ongikan](https://github.com/ONGIKAN/ndarray-fft-ongikan) | `1.0.3-ongikan.1` | fork |
+| 32 | [robust-point-in-polygon-ongikan](https://github.com/ONGIKAN/robust-point-in-polygon-ongikan) | `1.0.3-ongikan.1` | fork |
+| 33 | [earcut-ongikan](https://github.com/ONGIKAN/earcut-ongikan) | `3.3.0-ongikan.1` | fork |
+| 34 | [maxrects-packer-ongikan](https://github.com/ONGIKAN/maxrects-packer-ongikan) | `3.0.0-ongikan.1` | fork |
+| 35 | [rust-lapper-ongikan](https://github.com/ONGIKAN/rust-lapper-ongikan) | `v2.0.1-ongikan.1` | fork |
+| 36 | [kurbo-ongikan](https://github.com/ONGIKAN/kurbo-ongikan) | `v0.13.2-ongikan.1` | fork |
+| 37 | [ONGIKAN](https://github.com/ONGIKAN/ONGIKAN) | 无 | 就是你现在看的这页 |
 
 </details>
 
@@ -117,7 +120,7 @@
 <sub>
 
 数据口径：版本号只取各仓 Release 里真实存在的 tag；无 Release 的写「无 / 开发中 / 演示页」；不写星标数、不写下载量、不挂第三方统计。<br>
-本页最后一次核对：2026-12-30。
+本页最后一次核对：2027-01-02（仓库数 / Release / 版本号均取自 GitHub API 实测）。
 
 </sub>
 </div>

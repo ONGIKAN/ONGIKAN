@@ -117,10 +117,5 @@
 ---
 
 <div align="center">
-<sub>
-
-数据口径：版本号只取各仓 Release 里真实存在的 tag；无 Release 的写「无 / 开发中 / 演示页」；不写星标数、不写下载量、不挂第三方统计。<br>
-本页最后一次核对：2027-01-02（仓库数 / Release / 版本号均取自 GitHub API 实测）。
-
-</sub>
+<p><sub>数据口径：版本号只取各仓 Release 里真实存在的 tag；无 Release 的写「无 / 开发中 / 演示页」；不写星标数、不写下载量、不挂第三方统计。<br>本页最后一次核对：2027-01-02（仓库数 / Release / 版本号均取自 GitHub API 实测）。</sub></p>
 </div>
